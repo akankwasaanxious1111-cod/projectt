@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <meta name="author" content="AKANKWASA ANXIOUS & FORTUNATE">
+    <meta name="description" content="This is my KAB dashboard">
+    <title>Kabale University - Dashboard</title>
+    <link rel="icon" href="Kab logo.png">
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            margin: 0; 
+            background-color: #f4f4f4; 
+            font-size: 25px;
+        }
+        header { 
+            background-color: #004997dc; 
+            color: white; 
+            padding: 10px; 
+            text-align: center; 
+        }
+        nav { 
+            background-color: #000000; 
+            padding: 10px; 
+        }
+        nav a { 
+            color: white; 
+            margin: 0 25px; 
+            text-decoration: none; 
+        }
+        .dashboard { 
+            padding: 20px; 
+            max-width: 1200px; 
+            margin: 0 auto; 
+        }
+        .welcome { 
+            background: rgb(252, 235, 4); 
+            padding: 20px; 
+            border-radius: 8px; 
+            box-shadow: 0 0 10px rgba(8, 235, 46, 0.938); 
+            margin-bottom: 20px; 
+        }
+        .section 1{ 
+            background: rgb(19, 228, 0); 
+            padding: 20px; 
+            border-radius: 8px; 
+            box-shadow: 0 0 10px rgb(21, 4, 255); 
+            margin-bottom: 20px; 
+        }
+
+        .section {
+            background-color: rgba(0, 219, 0, 0.993);
+            padding: 20px; 
+            border-radius: 8px; 
+            box-shadow: 0 0 10px rgb(21, 4, 255); margin-bottom: 20px; }
+        
+
+        .news { 
+            background: rgb(74, 1, 243); 
+            padding: 20px; 
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgb(21, 4, 255); 
+            margin-bottom: 20px; 
+        }
+
+        button{
+            display: inline-block;
+            border-radius: 10px;
+            color: white;
+            background-color: #fff9f9;
+            font-size: 20px;
+            padding: 10px 15px;
+        }
+        button:hover{
+            background-color: rgb(2, 199, 199);
+        }
+        .logout { 
+            background-color: #fc0720; 
+            color: white; 
+            padding: 10px; 
+            border: 5px; 
+            border-radius: 4px; 
+            cursor: pointer; 
+            float: right; 
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="Kab_logo-removebg-preview.png" alt="KAB logo">
+        <h1>Kabale University (KAB) <br> Portal</h1>
+        <p><em>Knowledge is the Future</em></p>
+    </header>
+    <nav>
+        <a href="home 3.html">Home</a>
+        <a href="academicboard.html">Academics</a>
+        <a href="student.html">Students</a>
+        <a href="staff.html">Staff</a>
+        <button class="logout" onclick="logout()">Logout</button>
+    </nav>
+    <div class="dashboard">
+        <div class="welcome">
+            <h2>Welcome to Your Dashboard!</h2>
+            <p>You are now logged in to the Kabale University portal. Access your resources below.</p>
+        </div>
+        <div class="section">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="https://www.kab.ac.ug/" target="_blank">University Website</a></li>
+                <li><a href="https://admissions.kab.ac.ug/" target="_blank">Admissions</a></li>
+                <li><a href="https://kabstudent.zeevarsity.com/portal-2.5/" target="_blank">Student Portal</a></li>
+                <li><a href="#" onclick="alert('Staff AIMS Login - Integrate with official API')">Staff AIMS</a></li>
+            </ul>
+        </div>
+        <div class="news">
+            <h3>Recent News</h3>
+            <p>UVAC National Education & Career Fair 2025 at Las Vegas Hotel, Mbarara. <em>(From official site)</em></p>
+           <button><a href="https://www.kab.ac.ug/category/news-events/" class="button">Click for more</a></button>
+        </div>
+    </div>
+    <a href="#">BACK TO TOP</a>
+
+    <script>
+        // Check if logged in (simple session check)
+       if (localStorage.getItem('loggedIn') !== 'true') {
+            window.location.href = 'login 3.html'; // Redirect to login if not authenticated
+        }
+
+        function logout() {
+            localStorage.removeItem('loggedIn');
+            window.location.href = 'login 3.html';
+        }
+    </script>
+</body>
+</html>

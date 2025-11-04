@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <meta name="author" content="AKANKWASA ANXIOUS & FORTUNATE">
+    <meta name="description" content="This is a login page for my kab">
+    <title>Kabale University - Login</title>
+<link rel="icon" href="Kab logo.png">
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            background-color: #f4f4f4; 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            height: 100vh; 
+            margin: 0;
+         }
+        .login-form 
+        { background: whitesmoke(235, 207, 207, 0.959); 
+            padding: 30px; 
+            border-radius: 40px; 
+            box-shadow: 0 0 20px rgba(0,0,0,0.1); 
+            width: 400px;
+         }
+        h2 { 
+            text-align: center; 
+            color: #333; 
+        }
+        input { 
+            width: 100%; 
+            padding: 10px; 
+            margin: 10px 0; 
+            border: 2px solid #140505; 
+            border-radius: 4px; 
+            box-sizing: border-box; 
+        }
+        button { 
+            width: 100%; 
+            padding: 10px; 
+            background-color: #004a99; 
+            color: white; 
+            border: none; 
+            cursor: pointer; 
+        }
+        button:hover {
+             background-color: #0056b3; 
+            }
+        .error {
+             color: red; 
+             text-align: center; 
+             margin-top: 10px; 
+            }
+        .university-logo { 
+            text-align: center; 
+            margin-bottom: 20px; 
+        }
+        .university-logo h1 { 
+            color: #1404a5; 
+            font-size: 35px; 
+        }
+    </style>
+</head>
+<body>
+    <div class="login-form">
+        
+        <div class="university-logo">
+            <img src="Kab_logo-removebg-preview.png" alt="KAB logo">
+            <h1>Kabale University <br>(KAB)</h1>
+            <p><em>Knowledge is the Future</em></p>
+        </div>
+        <h2>Login to Portal</h2>
+        <form id="loginForm">
+            <label for="Username"><strong>Username/Email</strong></label>
+            <input type="text" id="username" placeholder="Username" required>
+            <label for="Passowrd"><strong>Passowrd</strong></label>
+            <input type="password" id="password" placeholder="Password" required>
+            <button type="submit">Login</button>
+        </form>
+        <a href="create-account.html"> <P></P>Create Account</P></a>
+        <div id="errorMessage" class="error"></div>
+    </div>
+
+    <script>
+alert("Welcome to KABALE UNIVERSITY (KAB) \nLOGIN PAGE")
+        document.getElementById('loginForm').addEventListener('submit', function(event) {
+            event.preventDefault(); // Prevent form submission
+            
+            const username = document.getElementById('username').value;
+            const password = document.getElementById('password').value;
+            const errorDiv = document.getElementById('errorMessage');
+            
+            // Simple demo validation (replace with server-side check)
+            if (username === 'anxious' && password === '12345') {
+                // Store a simple session flag (use cookies/localStorage in real apps)
+                localStorage.setItem('loggedIn', 'true');
+                window.location.href = 'dashboard 3.html'; // Redirect to dashboard
+            } else {
+                errorDiv.textContent = 'Invalid username or password. Try using a correct password or username';
+            }
+        });
+    </script>
+</body>
+</html>
